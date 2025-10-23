@@ -1,0 +1,13 @@
+{
+  "wallpaperShufflerPlugin": {
+    "enabled": true,
+    "shuffleInterval": "90"
+  },
+  "dankBatteryAlerts": {
+    "enabled": true
+  },
+  "dankHooks": {
+    "enabled": true,
+    "wallpaperPath": "/home/kei/.config/niri/script/applycolors.sh"
+  }
+}
